@@ -12,3 +12,8 @@ https://github.com/akash-balakrishnan-22/langgraph-beginners/blob/main/colab-not
 
 langchaingraph - tool calling 
 https://github.com/akash-balakrishnan-22/langgraph-beginners/blob/main/colab-notebooks/LangGraph_Tools.ipynb
+
+aws bed rock - prompt eng 
+krish niki
+https://github.com/krishnaik06/AWS-Bedrock/blob/main/llama2.py
+
