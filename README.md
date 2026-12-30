@@ -26,3 +26,12 @@ Thiruu - tamil all links
 1.
 https://github.com/Thirumurugan240?tab=overview&from=2024-12-01&to=2024-12-31
 
+
+langchain
+
+
+langgraph github link
+multi agent all promman
+
+https://github.com/Thirumurugan240/langgraph_masterclass
+
